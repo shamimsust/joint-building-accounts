@@ -1,0 +1,5 @@
+__pycache__/
+*.zip
+building-accounts-*.json
+building-accounts-*.xlsx
+building-accounts-*.csv
